@@ -1,0 +1,22 @@
+{"appointment_id":"a1","uhid":"U123","symptoms":"chest pain","department":"Cardiology","status":"requested","created_at":"2026-01-03T10:00:00","diff":1,"time":1767445652632}
+{"appointment_id":"a7","uhid":"U753","symptoms":"stomach ache","department":"General Medicine","status":"requested","created_at":"2026-01-03T10:30:00","diff":1,"time":1767445675722}
+{"appointment_id":"a5","uhid":"U654","symptoms":"dizziness","department":"General Medicine","status":"requested","created_at":"2026-01-03T10:20:00","diff":1,"time":1767445675722}
+{"appointment_id":"a2","uhid":"U456","symptoms":"headache","department":"Neurology","status":"requested","created_at":"2026-01-03T10:05:00","diff":1,"time":1767445675722}
+{"appointment_id":"a3","uhid":"U789","symptoms":"abdominal pain","department":"General Medicine","status":"requested","created_at":"2026-01-03T10:10:00","diff":1,"time":1767445675722}
+{"appointment_id":"a99","uhid":"U999","symptoms":"chest pain and heaviness","department":"Cardiology","status":"requested","created_at":"2026-01-03T18:30:00","diff":1,"time":1767445675722}
+{"appointment_id":"a9","uhid":"U357","symptoms":"high fever","department":"General Medicine","status":"requested","created_at":"2026-01-03T10:40:00","diff":1,"time":1767445675722}
+{"appointment_id":"a4","uhid":"U321","symptoms":"back pain","department":"General Medicine","status":"requested","created_at":"2026-01-03T10:15:00","diff":1,"time":1767445675722}
+{"appointment_id":"a6","uhid":"U852","symptoms":"shortness of breath","department":"Pulmonology","status":"requested","created_at":"2026-01-03T10:25:00","diff":1,"time":1767445675722}
+{"appointment_id":"a8","uhid":"U159","symptoms":"migraine","department":"Neurology","status":"requested","created_at":"2026-01-03T10:35:00","diff":1,"time":1767445675722}
+{"appointment_id":"a10","uhid":"U258","symptoms":"joint pain","department":"General Medicine","status":"requested","created_at":"2026-01-03T10:45:00","diff":1,"time":1767445675722}
+{"appointment_id":"a7","uhid":"U753","symptoms":"stomach ache","department":"General Medicine","status":"requested","created_at":"2026-01-03T10:30:00","diff":-1,"time":1767446191722}
+{"appointment_id":"a5","uhid":"U654","symptoms":"dizziness","department":"General Medicine","status":"requested","created_at":"2026-01-03T10:20:00","diff":-1,"time":1767446191722}
+{"appointment_id":"a1","uhid":"U123","symptoms":"chest pain","department":"Cardiology","status":"requested","created_at":"2026-01-03T10:00:00","diff":-1,"time":1767446191722}
+{"appointment_id":"a2","uhid":"U456","symptoms":"headache","department":"Neurology","status":"requested","created_at":"2026-01-03T10:05:00","diff":-1,"time":1767446191722}
+{"appointment_id":"a3","uhid":"U789","symptoms":"abdominal pain","department":"General Medicine","status":"requested","created_at":"2026-01-03T10:10:00","diff":-1,"time":1767446191722}
+{"appointment_id":"a99","uhid":"U999","symptoms":"chest pain and heaviness","department":"Cardiology","status":"requested","created_at":"2026-01-03T18:30:00","diff":-1,"time":1767446191722}
+{"appointment_id":"a9","uhid":"U357","symptoms":"high fever","department":"General Medicine","status":"requested","created_at":"2026-01-03T10:40:00","diff":-1,"time":1767446191722}
+{"appointment_id":"a4","uhid":"U321","symptoms":"back pain","department":"General Medicine","status":"requested","created_at":"2026-01-03T10:15:00","diff":-1,"time":1767446191722}
+{"appointment_id":"a6","uhid":"U852","symptoms":"shortness of breath","department":"Pulmonology","status":"requested","created_at":"2026-01-03T10:25:00","diff":-1,"time":1767446191722}
+{"appointment_id":"a8","uhid":"U159","symptoms":"migraine","department":"Neurology","status":"requested","created_at":"2026-01-03T10:35:00","diff":-1,"time":1767446191722}
+{"appointment_id":"a10","uhid":"U258","symptoms":"joint pain","department":"General Medicine","status":"requested","created_at":"2026-01-03T10:45:00","diff":-1,"time":1767446191722}
